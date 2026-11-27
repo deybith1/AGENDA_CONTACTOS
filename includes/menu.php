@@ -1,0 +1,1 @@
+<?php // El menú compartido se encuentra en includes/header.php para mantener una sola navegación. ?>
